@@ -1,0 +1,166 @@
+body{
+    background:linear-gradient(135deg, #F2E0C8, #B8D3DA);
+    overflow: hidden;
+    width: 100%;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding-top: 4px;
+}
+
+.back img{
+    width: 30px;
+}
+
+.kalimat1{
+    font-size: 15px;
+    color: rgb(158, 158, 158);
+    text-align: center;
+    padding-bottom: 0px;
+    margin-bottom: 0px;
+}
+
+
+label {
+    display: block;
+    margin-bottom: 2px;
+}
+
+
+input[type=text]{
+    width: 100%; 
+    border: 1px solid lightgray; 
+    border-radius: 15px; 
+    box-sizing: border-box; 
+    text-align: left;
+    padding-top: 4px;
+    margin-bottom: 10px;
+    padding-left: 12px;
+    padding-bottom: 2px;
+    margin-top: 2px; 
+    font-size: 15px;
+}
+
+select{
+    width: 25%;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    padding-left: 5px;
+    border: 1px solid lightgray;
+    border-radius: 15px;
+    text-align: left;
+    font-size: 15px;
+    margin-top: 2px;
+    margin-bottom: 10px;
+}
+
+input[type=date]{
+    border: 1px solid lightgray;
+    border-radius: 15px;
+    width: 110px;
+    text-align: left;
+    padding-top: 2px;
+    font-size: 15px;
+    padding-bottom: 2px;
+    padding-left: 8px;
+    margin-top: 2px;
+    margin-bottom: 10px;
+}
+
+input[type=password] {
+    width: 100%;
+    border: 1px solid lightgray;
+    border-radius: 15px;
+    box-sizing: border-box;
+    text-align: left;
+    margin-bottom: 10px;
+    font-size: 15px;
+    padding-top: 4px;
+    padding-left: 12px;
+    padding-bottom: 2px;
+    margin-top: 2px;
+}
+
+input[type=submit] {
+    background-color: #F2E0C8;
+    color: #000;
+    cursor: pointer;
+    border: none;
+    border-radius: 50px;
+    padding: 12px 10px;
+    margin-left: 160px;
+    margin-top: 3px;
+}
+
+input[type=submit]:hover {
+    background-color: #f1cfa2;
+}
+
+.container {
+    border-radius: 20px;
+    box-shadow: 0px 3px rgb(173, 173, 173);
+    background-color: #F1CEE2;
+    padding: 15px;
+    width: 380PX;
+    margin: 0px auto;
+    position: relative;
+    border: 1px solid lightgray;    
+    /* Naikkan container ke atas */
+    transform: translateY(-15px); 
+}
+
+.bubble1 img{
+    width: 100px;
+}
+
+.bubble1 {
+    width: 50px;
+    height: 0px;
+    border-radius: 50%;
+    bottom: 20px;
+    right: 20px;
+    animation: float 3s infinite ease-in-out;
+    position: absolute;
+    left: 5%; 
+    top: 75%;
+}
+
+.bubble2 img{
+    width: 150px;
+}
+
+.bubble2 {
+    width: 50%;
+    height: 0px;
+    border-radius: 50%;
+    bottom: 20px;
+    left: 80%;
+    animation: float 3s infinite ease-in-out;
+    position: absolute;
+    top: 30%;
+}
+
+.bubble3 img{
+    width: 200px;
+}
+
+.bubble3 {
+    width: 50px;
+    height: 0px;
+    border-radius: 50%;
+    bottom: 20px;
+    right: 20px;
+    animation: float 3s infinite ease-in-out;
+    position: absolute;
+    left: 15%; 
+    top: 5%;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0); }
+}

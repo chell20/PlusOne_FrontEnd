@@ -1,0 +1,176 @@
+/* Reset & Global */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #F2E0C8, #F1CEE2, #B8D3DA);
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: linear-gradient(to bottom, #dce3ec, #eaf6f6);
+  border-right: 3px solid #ccc;
+  width: 200px;
+  height: 100vh;
+  padding-top: 13px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  z-index: 10;
+}
+
+.back img {
+  position: absolute;
+  height: 7vh;
+  top: 14px;
+  left: 230px;
+  z-index: 999;
+}
+
+.main-contentAtas {
+  position: fixed;
+  top: 0;
+  left: 190px; /* agar tidak menabrak sidebar */
+  background: #DDA5C5;
+  width: calc(100% - 190px); /* sisa dari lebar layar dikurangi sidebar */
+  height: 100px; /* atur tinggi agar muat teks */
+  display: flex;
+  align-items: center;
+  padding-left: 30px; /* jarak dari kiri */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  z-index: 1;
+  height: 12vh;
+}
+
+.kalimat1 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #000;
+  margin-left: 60px;
+}
+
+.menu-item {
+  display: flex;
+  flex-direction: row;       /* dari column jadi row */
+  align-items: center;       /* vertikal rata tengah */
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  transition: transform 0.2s ease;
+  gap: 10px;                 /* jarak antara gambar dan teks */
+  width: 100%;               /* agar align center dalam sidebar */
+  padding: 10px 20px;
+}
+
+.menu-item img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+  margin: 0;                 /* hapus margin bawah kalau ada */
+}
+
+.menu-item span {
+  font-size: 20px;
+}
+
+.menu-item:hover {
+  transform: scale(1.05);
+}
+
+
+.main-contentCenter {
+  position: relative;
+  margin-left: 190px;
+  height: calc(100vh - 12vh);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+  z-index: 1; /* PENTING */
+}
+
+.background-logo {
+  position: absolute;
+  top: 60%; 
+  left: 50%;
+  width: 400px;
+  height: 400px;
+  background: url('images/image 29.png') no-repeat center center;
+  background-size: contain;
+  opacity: 0.3; /* agar lebih samar dan gak ganggu isi */
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 0; /* PALING BELAKANG */
+}
+
+.content-wrapper {
+  position: relative;
+  z-index: 2; /* LEBIH TINGGI dari background */
+}
+
+.container {
+  border-radius: 20px;
+  box-shadow: 0px 3px rgb(173, 173, 173);
+  background-color: #DCB4CA;
+  padding: 30px;
+  width: 590px;
+  margin-top: 130px;
+  border: 1px solid lightgray;
+  z-index: 3; /* DI ATAS BACKGROUND */
+  position: relative;
+  height: 40vh;
+}
+
+.kalimat2, .kalimat3{
+    display: block;
+    margin-top: 10px;
+    text-align: left;
+}
+
+.copyButton {
+  background-color: #F2E0C8;
+  color: black;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  float: right;
+  margin-top: 75px;
+  font-size: 60%;
+  margin-right: 20px;
+}
+
+.Laterbutton {
+  background-color: #F2E0C8;
+  color: black;
+  border: none;
+  padding: 10px 35px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  float: right;
+  box-shadow: 0 3px 1px rgba(0, 0, 0, 0.2);
+  margin-top: 14px;
+  font-size: 100%;
+  margin-right: 20px;
+}
+
+.Laterbutton:hover {
+  background-color: #cab89f;
+  transform: scale(1.15);
+}
+
+
+
+

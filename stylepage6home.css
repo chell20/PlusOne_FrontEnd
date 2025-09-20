@@ -1,0 +1,161 @@
+/* Reset & Global */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #F2E0C8, #F1CEE2, #B8D3DA);
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: linear-gradient(to bottom, #dce3ec, #eaf6f6);
+  border-right: 3px solid #ccc;
+  width: 200px;
+  height: 100vh;
+  padding-top: 13px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  z-index: 10;
+}
+
+.main-contentAtas {
+  position: fixed;
+  top: 0;
+  left: 190px; /* agar tidak menabrak sidebar */
+  background: #DDA5C5;
+  width: calc(100% - 190px); /* sisa dari lebar layar dikurangi sidebar */
+  height: 100px; /* atur tinggi agar muat teks */
+  display: flex;
+  align-items: center;
+  padding-left: 30px; /* jarak dari kiri */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  z-index: 1;
+  height: 12vh;
+}
+
+.menu-item {
+  display: flex;
+  flex-direction: row;       /* dari column jadi row */
+  align-items: center;       /* vertikal rata tengah */
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  transition: transform 0.2s ease;
+  gap: 10px;                 /* jarak antara gambar dan teks */
+  width: 100%;               /* agar align center dalam sidebar */
+  padding: 10px 20px;
+}
+
+.menu-item img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+  margin: 0;                 /* hapus margin bawah kalau ada */
+}
+
+.menu-item span {
+  font-size: 20px;
+}
+
+.menu-item:hover {
+  transform: scale(1.05);
+}
+
+/* Konten utama */
+.main-content {
+  margin-left: 190px;
+  padding: 30px;
+}
+.kalimat1 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #000;
+  /* margin-bottom: 20px; */
+}
+
+.buttonApi{
+  border: none;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  background-color: transparent;
+  margin-top: 60px;
+  margin-left: -30px;
+}
+
+.buttonApi img{
+  width: 230px;
+  height: 250px;
+  animation: pulse 1.5s infinite ease-in-out;
+}
+
+.buttonApi:hover{
+  transform: scale(1.08);
+}
+
+.totalStreaks {
+  display: flex;
+  gap: 20px;
+  position: absolute;
+  bottom: 40px;      /* Jarak dari bawah */
+  right: 80px;       /* Jarak dari kanan */
+}
+
+/* Tombolnya */
+.ButtonTotalstreaks {
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 10px;
+  background: linear-gradient(to right, #FFA4DA, #F2E0C8); /* warna box tombol */
+  box-shadow: 0px 2px #9b9b9b;
+  transition: transform 0.2s ease;
+}
+
+/* Efek hover tombol */
+.ButtonTotalstreaks:hover {
+  transform: scale(1.15);
+}
+
+.kalimat2{
+  font-size: 20px;
+  font-weight: bold;
+  color: #ff0000;
+  margin-top: -25px;
+  margin-left: 53px;
+}
+
+.kalimat3{
+  font-size: 15px;
+  color: #ff0000;
+  margin-left: 48px;
+}
+
+/* Tulisan gradient */
+.gradient-text {
+  font-size: 18px;
+  font-weight: bold;
+  background: linear-gradient(to right, #44B0E7, #FFFFFF);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 0.4px #1d79a7;
+}
+
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+}
+
+

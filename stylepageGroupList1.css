@@ -1,0 +1,147 @@
+/* Reset & Global */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #F2E0C8, #F1CEE2, #B8D3DA);
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: linear-gradient(to bottom, #dce3ec, #eaf6f6);
+  border-right: 3px solid #ccc;
+  width: 200px;
+  height: 100vh;
+  padding-top: 13px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  z-index: 10;
+}
+
+.back img {
+  position: absolute;
+  height: 7vh;
+  top: 14px;
+  left: 230px;
+  z-index: 999;
+}
+
+.main-contentAtas {
+  position: fixed;
+  top: 0;
+  left: 190px; /* agar tidak menabrak sidebar */
+  background: #DDA5C5;
+  width: calc(100% - 190px); /* sisa dari lebar layar dikurangi sidebar */
+  height: 100px; /* atur tinggi agar muat teks */
+  display: flex;
+  align-items: center;
+  padding-left: 30px; /* jarak dari kiri */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  z-index: 1;
+  height: 12vh;
+}
+
+.kalimat1 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #000;
+  margin-left: 60px;
+}
+
+.menu-item {
+  display: flex;
+  flex-direction: row;       /* dari column jadi row */
+  align-items: center;       /* vertikal rata tengah */
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  transition: transform 0.2s ease;
+  gap: 10px;                 /* jarak antara gambar dan teks */
+  width: 100%;               /* agar align center dalam sidebar */
+  padding: 10px 20px;
+}
+
+.menu-item img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+  margin: 0;                 /* hapus margin bawah kalau ada */
+}
+
+.menu-item span {
+  font-size: 20px;
+}
+
+.menu-item:hover {
+  transform: scale(1.05);
+}
+
+
+.main-contentCenter {
+  position: relative;    /* agar anak-anak bisa pakai position absolute relatif sini */
+  margin-left: 190px;    /* agar tidak nabrak sidebar */
+  height: calc(100vh - 12vh);
+  display: flex;
+  justify-content: center;  /* horizontal center */
+  align-items: center;      /* vertical center */
+  text-align: center;
+  overflow: hidden;
+}
+
+.background-logo {
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  width: 400px;       /* ukuran logo besar, bisa kamu sesuaikan */
+  height: 400px;      /* sama tinggi dan lebar supaya proporsional */
+  background: url('images/image 29.png') no-repeat center center;
+  background-size: contain;
+  opacity: 0.3;       /* buat samar, supaya tidak ganggu teks */
+  transform: translate(-50%, -50%); /* supaya tepat di tengah container */
+  pointer-events: none; /* supaya klik tetap ke elemen di depan */
+  z-index: 0;
+}
+
+.content-wrapper {
+  position: relative;
+  z-index: 1;
+}
+
+.group-text {
+  font-size: 22px;
+  color: #000;
+  font-weight: bold;
+  margin-top: 130px;
+  z-index: 1;   
+}
+
+.new-group-button {
+    padding: 12px 24px;
+    font-size: 18px;
+    background-color: #F2E0C8;
+    color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    box-shadow: 0px 3px rgb(173, 173, 173);
+    z-index: 1; 
+    margin-top: 20px;  
+}
+
+.new-group-button:hover {
+    transform: scale(1.15);
+}
+
+
+

@@ -1,0 +1,139 @@
+body{
+    background: linear-gradient(135deg, #F1CEE2, #F2E0C8);
+    width: 99%;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+
+/* HEADER CONTAINER */
+.header {
+    justify-content: space-between; 
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+/* LOGO */
+.logo img {
+    width: 100px;
+}
+
+/* NAVIGATION BUTTONS */
+.nav-buttons {
+    display: flex;
+    gap: 20px; /* Beri jarak antar tombol */
+}
+
+.nav-buttons button {
+    padding: 5px 10px;
+    border: 0px;
+    background-color: white;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 10px;
+    box-shadow: 0px 2px #d3d3d3;
+}
+
+.contactBtn:hover {
+    background-color: #FF9292;
+    border: 0px;
+    transform: scale(1.05);
+}
+
+.signBtn:hover {
+    background-color: #FF9292;
+    border: 0px;
+    transform: scale(1.05);
+}
+
+.logBtn:hover {
+    background-color: #FF9292;
+    border: 0px;
+    transform: scale(1.05);
+}
+
+.cta:hover {
+    border: 0px;
+    transform: scale(1.15);
+}
+
+.kalimat1{
+    width: 100%;
+    max-width: 1500px;
+    padding-top: 80px;
+    text-align: center;
+    font-size: 30px;
+    justify-content: space-between; 
+    padding: 0px 0px;
+}
+
+.kalimat1 h1 {
+    margin-bottom: 10px; 
+}
+
+.cta{
+    padding: 10px 10px;
+    margin: 0px;
+    width: 320px;  
+    height: 55px;  
+    color: #fff;
+    font-size: 30px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #FF6666, #C355FF);
+    border: 0px;
+    cursor: pointer;
+}
+
+.bubble1 img{
+    width: 200px;
+}
+
+.bubble1 {
+    width: 50%;
+    height: 0px;
+    border-radius: 50%;
+    bottom: 20px;
+    right: 20px;
+    animation: float 3s infinite ease-in-out;
+    position: absolute;
+    left: 4%; 
+    top: 70%;
+}
+
+.bubble2 img{
+    width: 250px;
+}
+
+.bubble2 {
+    width: 50%;
+    height: 0px;
+    border-radius: 50%;
+    bottom: 20px;
+    right: 20px;
+    animation: float 3s infinite ease-in-out;
+    position: absolute;
+    left: 60%;
+    top: 55%;
+}
+
+.bubble3 {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    bottom: 20px;
+    right: 20px;
+    animation: float 3s infinite ease-in-out;
+    left: 10%;
+}
+
+.bubble3 img{
+    width: 103px;
+    margin-left: 200px;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0); }
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Profile</title>
+    <link rel="stylesheet" href="stylepage5profile.css">
+</head>
+<body>
+    
+    <div class="container">
+        <h2>Create your profile</h2>
+        
+        <!-- Gambar default bisa diganti -->
+        <label for="profile-input">
+            <img id="profile-img" src="default-profile.png" alt="Profile Icon" class="profile-img">
+        </label>
+        <input type="file" id="profile-input" accept="image/*" hidden>
+        <button class="finish-btn" onclick="saveAndGo()">Finish</button>
+        <button class="resetProfile" onclick="clearProfile()">Reset Profile</button>
+
+    </div>
+    
+    <script>
+        // Saat gambar dipilih, tampilkan dan simpan ke localStorage
+        document.getElementById("profile-input").addEventListener("change", function(event) {
+            const file = event.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    const imageData = e.target.result;
+                    document.getElementById("profile-img").src = imageData;
+                    localStorage.setItem("profilePic", imageData); // simpan ke localStorage
+                };
+                reader.readAsDataURL(file);
+            }
+        });
+
+        function clearProfile() {
+            localStorage.removeItem("profilePic");
+            alert("Foto profil telah dihapus. Refresh halaman.");
+        }
+
+        function saveAndGo() {
+            // Redirect ke halaman home
+            window.location.href = "page6home.html";
+        }
+    </script>
+
+</body>
+</html>

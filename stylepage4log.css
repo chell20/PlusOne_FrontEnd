@@ -1,0 +1,140 @@
+body{
+    background: linear-gradient(180deg, #F1CEE2, #F2E0C8);
+    width: 100%;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+
+/* HEADER CONTAINER */
+.header {
+    justify-content: space-between; 
+    display: flex;
+    align-items: center;
+    padding: 8px 20px;
+}
+
+.back img{
+    width: 30px;
+    margin-left: 0px;
+    margin-top: 4px;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 20px; /* Beri jarak antar tombol */
+    margin-left: auto;
+    margin-right: 12px;
+}
+
+.nav-buttons button {
+    padding: 5px 10px;
+    border: 0px;
+    background-color: white;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 10px;
+    box-shadow: 0px 2px #d3d3d3;
+}
+
+.contactBtn:hover {
+    background-color: #FF9292;
+    border: 0px;
+    transform: scale(1.05);
+}
+
+.signBtn:hover {
+    background-color: #FF9292;
+    border: 0px;
+    transform: scale(1.05);
+}
+
+.logBtn:hover {
+    background-color: #FF9292;
+    border: 0px;
+    transform: scale(1.05);
+}
+
+
+.kalimat1{
+    font-size: 15px;
+    color: rgb(158, 158, 158);
+    text-align: center;
+    padding-bottom: 0px;
+    margin-bottom: 0px;
+}
+
+
+label {
+    display: block;
+    margin-bottom: 4px;
+}
+
+
+input[type=text]{
+    width: 100%; 
+    border: 1px solid lightgray; 
+    border-radius: 15px; 
+    box-sizing: border-box; 
+    text-align: left;
+    padding-top: 4px;
+    margin-bottom: 30px;
+    padding-left: 12px;
+    padding-bottom: 2px;
+    margin-top: 4px; 
+    font-size: 15px;
+}
+
+input[type=password] {
+    width: 100%;
+    border: 1px solid lightgray;
+    border-radius: 15px;
+    box-sizing: border-box;
+    text-align: left;
+    margin-bottom: 10px;
+    font-size: 15px;
+    padding-top: 4px;
+    padding-left: 12px;
+    padding-bottom: 2px;
+    margin-top: 4px;
+}
+
+input[type=submit] {
+    background-color: #F2E0C8;
+    color: #000;
+    cursor: pointer;
+    border: none;
+    border-radius: 50px;
+    padding: 12px 10px;
+    width: 100px;
+    margin-left: 152px;
+    margin-top: 100px;
+    margin-bottom: 10px;
+    font-size: 17px;
+}
+
+input[type=submit]:hover {
+    background-color: #f1cfa2;
+}
+
+.container {
+    border-radius: 20px;
+    box-shadow: 0px 3px rgb(173, 173, 173);
+    background-color: #F1CEE2;
+    padding: 20px;
+    width: 400PX;
+    margin: auto;
+    position: relative;
+    border: 1px solid lightgray;    
+    /* Naikkan container ke atas */
+    transform: translateY(-15px); 
+    padding-top: 30px;
+}
+
+.kalimat2{
+    font-size: 15px;
+    color: rgb(158, 158, 158);
+    text-align: center;
+    padding-bottom: 0px;
+    margin-bottom: 0px;
+}

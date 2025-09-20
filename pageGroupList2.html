@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Group 2</title>
+  <link rel="stylesheet" href="stylepageGroupList2.css" />
+</head>
+<body>
+<!-- Sidebar -->
+    <div class="sidebar">
+        <a href="page5profile.html" class="menu-item">
+            <img id="profileImage"/>
+            <span class="editIconProfile">Profile</span>
+        </a>
+        <a href="page6home.html" class="menu-item">
+            <img src="images/Home.png"/>
+            <span class="editIconHome">Home</span>
+        </a>
+        <a href="#" class="menu-item">
+            <img src="images/Group 15.png"/>
+            <span class="editIconNotes">Notes</span>
+        </a>
+        <a href="#" class="menu-item">
+            <img src="images/Group 11.png"/>
+            <span class="editIconTodolist">To-do list</span>
+        </a>
+        <a href="pageGroupList1.html" class="menu-item">
+            <img src="images/iconGroup.png"/>
+            <span class="editIconGroup">Group List</span>
+        </a>
+    </div>
+
+<!-- Konten utama -->
+    <div class="main-content">
+        <div class="back">
+            <a href="pageGroupList1.html">
+                <img src="images/Polygon 1.png">
+            </a>
+        </div>
+        
+        <div class="main-contentAtas">
+            <h1 class="kalimat1">Your Groups</h1>
+        </div>
+
+        <div class="main-contentCenter">
+            <div class="background-logo"></div>  <!-- ini logo besar di belakang -->
+            <div class="content-wrapper">
+                <div class="container">
+                    <label for="yGroupName">Group Name</label>
+                    <input type="text" id="yGroupName" name="yGroupName" placeholder="Input your group name..">
+
+                    <label for="yDescription">Description</label>
+                    <textarea id="yDescription" name="yDescription" rows="4" placeholder="Write something in your description.."></textarea>
+
+                    <a href="pageGroupList3.html">
+                        <button class="next-button">Next</button>
+                    </a>
+                    
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+    </div>
+
+  <!-- JavaScript untuk gambar profile -->
+  <script>
+      window.onload = function () {
+        const img = localStorage.getItem('profilePic');
+        const profile = document.getElementById('profileImage');
+        if (img) {
+          profile.src = img;
+        } else {
+          profile.src = "images/default-profile.png"; // fallback default
+        }
+      };
+  </script>
+</body>
+</html>
